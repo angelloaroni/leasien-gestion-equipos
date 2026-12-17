@@ -4,6 +4,11 @@ Aplicación del reto técnico de Leasein para consultar un inventario, filtrar p
 
 Laravel 12 expone la API y guarda el inventario en PostgreSQL. Vue 3 muestra la tabla con PrimeVue DataTable. Vite compila los recursos de la interfaz y Laravel sirve la página principal.
 
+## Enlaces de entrega
+
+- [Repositorio en GitHub](https://github.com/angelloaroni/leasien-gestion-equipos)
+- [Aplicación desplegada](https://leasien-gestion-equipos-production.up.railway.app)
+
 ## Antes de empezar
 
 | Herramienta | Para qué se usa |
